@@ -1,0 +1,29 @@
+===================== Pseudo Linux OS Help =====================
+
+Podstawowe komendy:
+ls           - wyswietla zawartosc katalogu
+pwd          - pokazuje biezacy katalog
+cd <folder>  - zmienia katalog
+mkdir <folder> - tworzy katalog
+rm <plik/katalog> - usuwa plik lub katalog
+cat <plik>  - wyswietla zawartosc pliku
+touch <plik> - tworzy pusty plik
+cp <plik1> <plik2> - kopiuje plik
+mv <plik1> <plik2> - przenosi lub zmienia nazwe pliku
+echo <tekst> > <plik> - zapisuje tekst do pliku
+clear        - czyści ekran
+whoami       - pokazuje nazwe uzytkownika
+date         - pokazuje aktualna date
+time         - pokazuje aktualny czas
+top          - symuluje menedzera procesow
+ping <adres> - wysyla ping do adresu
+exit         - konczy dzialanie pseudo-Linuxa
+
+Pseudo-menadzer pakietow (APT):
+apt install <program> - instaluje program w bin
+apt remove <program>  - usuwa program z bin
+
+Uruchamianie programow z bin:
+<nazwa_programu> - uruchamia program/skrypt znajdujacy sie w bin
+
+==================================================================
